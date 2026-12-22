@@ -1,5 +1,8 @@
 # Crimson Apex Kart — Sunset Grand Prix
 
+![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![make.fun rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/heng695/crimson-apex-kart/rank.svg)
+
 An original arcade kart racer in **one static HTML file**: eight karts on a
 glowing sunset coastline circuit, three laps, item crates, drift boosts,
 oil slicks, bubble shields, coin magnets and boost pads. Built by an AI
